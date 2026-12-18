@@ -1,0 +1,35 @@
+
+# Python
+__pycache__/
+*.pyc
+venv/
+backend-venv/
+.env
+.env.*
+
+# Next.js
+node_modules/
+.next/
+out/
+
+# Flutter
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+
+# Database
+*.sqlite3
+
+# Large satellite data
+dataset/raw/
+dataset/processed/
+*.tif
+*.tiff
+
+# AI model files
+*.pt
+*.pth
+
+# IDE
+.idea/
